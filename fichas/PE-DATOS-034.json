@@ -1,0 +1,123 @@
+{
+ "id": "PE-DATOS-034",
+ "version_ficha": "1.0.0",
+ "estado_ficha": "verificada",
+ "jurisdiccion": {
+  "pais": "PE",
+  "nivel": "nacional"
+ },
+ "dominio": {
+  "codigo": "proteccion_datos",
+  "sectores": [],
+  "etiquetas": [
+   "videovigilancia",
+   "deber_de_informar",
+   "trabajadores"
+  ]
+ },
+ "obligacion": {
+  "titulo": "Informar a los trabajadores, con carteles, que su trabajo se controla con cámaras",
+  "descripcion": "Informar a los trabajadores de los controles videovigilados mediante carteles o, en su defecto, mediante los avisos informativos de la directiva; informar además de manera individualizada a cada trabajador es facultativo, si se considera pertinente. En el caso de trabajadores del hogar, para acreditar el cumplimiento basta que el empleador acredite de forma razonable que cumplió el deber de informar del art. 18 de la Ley.",
+  "tipo": "informar",
+  "fuente_ref": [
+   "F1"
+  ]
+ },
+ "sujeto_obligado": {
+  "descripcion": "El empleador que, en ejercicio de su poder de dirección, vigila las actividades laborales de sus trabajadores mediante la captación o el tratamiento de datos con sistemas de videovigilancia.",
+  "logica": "todas",
+  "condiciones": [
+   {
+    "variable": "videovigila_trabajadores",
+    "operador": "igual",
+    "valor": true,
+    "fuente_ref": [
+     "F1"
+    ]
+   }
+  ]
+ },
+ "temporalidad": {
+  "fecha_vigencia": "2020-03-17",
+  "periodicidad": "continua"
+ },
+ "fuentes": [
+  {
+   "id": "F1",
+   "capa": "2_instrumento_autoridad",
+   "tipo": "directiva",
+   "emisor": "Dirección General de Transparencia, Acceso a la Información Pública y Protección de Datos Personales (ANPD)",
+   "numero": "R.D. 02-2020-JUS/DGTAIPD (Directiva 01-2020-JUS/DGTAIPD)",
+   "titulo": "Directiva para el Tratamiento de Datos Personales mediante Sistemas de Videovigilancia",
+   "fecha_publicacion": "2020-01-16",
+   "url": "https://www.gob.pe/institucion/minjus/normas-legales/441859-02-2020-jus-dgtaipd",
+   "fuerza": "vinculante_general",
+   "estado": "vigente",
+   "relacion": "precisa",
+   "solidez": "media",
+   "localizador": "III; 7.9; 7.10; VIII",
+   "verificado_en": "2026-12-15"
+  },
+  {
+   "id": "F2",
+   "capa": "2_instrumento_autoridad",
+   "tipo": "nota_prensa",
+   "emisor": "Ministerio de Justicia y Derechos Humanos",
+   "titulo": "Nota del 16 de enero de 2020: MINJUSDH aprueba Directiva para el tratamiento de datos personales mediante sistemas de videovigilancia",
+   "fecha_publicacion": "2020-01-16",
+   "url": "https://www.gob.pe/institucion/minjus/noticias/77861-minjusdh-aprueba-directiva-para-el-tratamiento-de-datos-personales-mediante-sistemas-de-videovigilancia",
+   "fuerza": "orientadora",
+   "estado": "vigente",
+   "relacion": "interpreta",
+   "solidez": "alta",
+   "verificado_en": "2026-12-15"
+  },
+  {
+   "id": "F3",
+   "capa": "2_instrumento_autoridad",
+   "tipo": "nota_prensa",
+   "emisor": "Ministerio de Justicia y Derechos Humanos",
+   "titulo": "Nota del 2 de abril de 2025: MINJUSDH fiscaliza y sanciona el uso inadecuado de cámaras de videovigilancia",
+   "fecha_publicacion": "2025-04-02",
+   "url": "https://www.gob.pe/institucion/minjus/noticias/1138592-minjusdh-fiscaliza-y-sanciona-el-uso-inadecuado-de-camaras-de-videovigilancia-y-envio-de-publicidad-no-deseada-de-servicios-inmobiliarios",
+   "fuerza": "orientadora",
+   "estado": "vigente",
+   "relacion": "interpreta",
+   "solidez": "media",
+   "verificado_en": "2026-12-15"
+  },
+  {
+   "id": "F4",
+   "capa": "1_norma",
+   "tipo": "decreto_supremo",
+   "emisor": "Ministerio de Justicia y Derechos Humanos",
+   "numero": "016-2024-JUS",
+   "titulo": "Reglamento de la Ley 29733, Ley de Protección de Datos Personales",
+   "fecha_publicacion": "2024-11-30",
+   "url": "https://www.gob.pe/institucion/anpd/normas-legales/6554453-16-2024-jus",
+   "fuerza": "vinculante_general",
+   "estado": "vigente",
+   "relacion": "crea",
+   "solidez": "alta",
+   "localizador": "arts. 132 a 134; 132.5 y 133.2",
+   "verificado_en": "2026-12-15"
+  }
+ ],
+ "consecuencias": {
+  "calificacion": "no_tipificada",
+  "fuente_ref": [
+   "F4"
+  ]
+ },
+ "control_calidad": {
+  "fecha_corte": "2026-12-15",
+  "verificado_en": "2026-12-15",
+  "metodo": "agente",
+  "no_verificado": [
+   "Vigencia de la directiva después de que el D.S. 016-2024-JUS derogara el Reglamento de 2013 que ella desarrollaba: ninguna norma la deroga y la ANPD la remitía como guía el 2-4-2025, pero no hay un pronunciamiento expreso.",
+   "Si el cartel general de la zona videovigilada (ficha PE-DATOS-032) basta para informar a los trabajadores, o hace falta uno que nombre el control laboral: la directiva dice «a través de carteles» sin fijar su contenido para este caso.",
+   "Qué infracción corresponde al empleador que no informa a los demás trabajadores: 7.10 solo remite al art. 18 de la Ley para los trabajadores del hogar, y el Reglamento no nombra este deber."
+  ],
+  "notas": "Para los trabajadores del hogar, 7.10 remite al deber de informar del art. 18 de la Ley, cuyo incumplimiento es leve si se omiten dos condiciones o menos (132.5) y grave si no se informa o se omiten tres o más (133.2)."
+ }
+}

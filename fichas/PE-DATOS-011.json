@@ -1,0 +1,86 @@
+{
+ "id": "PE-DATOS-011",
+ "version_ficha": "1.0.0",
+ "estado_ficha": "verificada",
+ "jurisdiccion": {
+  "pais": "PE",
+  "nivel": "nacional"
+ },
+ "dominio": {
+  "codigo": "proteccion_datos",
+  "sectores": [],
+  "etiquetas": [
+   "evaluacion_de_impacto"
+  ]
+ },
+ "obligacion": {
+  "titulo": "Evaluación de impacto (facultativa)",
+  "descripcion": "Puede realizar, de manera facultativa y antes del tratamiento, una evaluación de impacto, especialmente con datos sensibles; si se acredita antes del procedimiento sancionador, es atenuante.",
+  "tipo": "evaluar",
+  "fuente_ref": [
+   "F1"
+  ]
+ },
+ "sujeto_obligado": {
+  "descripcion": "Titular del banco de datos o responsable del tratamiento.",
+  "logica": "todas",
+  "condiciones": [
+   {
+    "variable": "trata_datos_sensibles",
+    "operador": "igual",
+    "valor": true,
+    "fuente_ref": [
+     "F1"
+    ]
+   }
+  ]
+ },
+ "temporalidad": {
+  "fecha_vigencia": "2025-03-31",
+  "periodicidad": "continua"
+ },
+ "fuentes": [
+  {
+   "id": "F1",
+   "capa": "1_norma",
+   "tipo": "decreto_supremo",
+   "emisor": "Ministerio de Justicia y Derechos Humanos",
+   "numero": "016-2024-JUS",
+   "titulo": "Reglamento de la Ley 29733, Ley de Protección de Datos Personales",
+   "fecha_publicacion": "2024-11-30",
+   "url": "https://www.gob.pe/institucion/anpd/normas-legales/6554453-16-2024-jus",
+   "fuerza": "vinculante_general",
+   "estado": "vigente",
+   "relacion": "crea",
+   "solidez": "alta",
+   "localizador": "art. 40.1; art. 125.4",
+   "verificado_en": "2026-12-15"
+  },
+  {
+   "id": "F2",
+   "capa": "2_instrumento_autoridad",
+   "tipo": "nota_prensa",
+   "emisor": "Ministerio de Justicia y Derechos Humanos",
+   "titulo": "Nota del 31 de marzo de 2025: entra en vigencia el nuevo Reglamento de la LPDP",
+   "fecha_publicacion": "2025-03-31",
+   "fuerza": "orientadora",
+   "estado": "vigente",
+   "relacion": "interpreta",
+   "solidez": "alta",
+   "verificado_en": "2026-12-15"
+  }
+ ],
+ "consecuencias": {
+  "calificacion": "no_tipificada",
+  "fuente_ref": [
+   "F1"
+  ]
+ },
+ "control_calidad": {
+  "fecha_corte": "2026-12-15",
+  "verificado_en": "2026-12-15",
+  "metodo": "agente",
+  "no_verificado": [],
+  "notas": "Las listas de infracciones (arts. 132 a 134) no nombran la evaluación de impacto; acreditarla antes del procedimiento sancionador es atenuante (125.4)."
+ }
+}

@@ -1,0 +1,103 @@
+{
+ "id": "PE-DATOS-002",
+ "version_ficha": "1.0.0",
+ "estado_ficha": "verificada",
+ "jurisdiccion": {
+  "pais": "PE",
+  "nivel": "nacional"
+ },
+ "dominio": {
+  "codigo": "proteccion_datos",
+  "sectores": [],
+  "etiquetas": [
+   "consentimiento",
+   "datos_sensibles"
+  ]
+ },
+ "obligacion": {
+  "titulo": "Obtener el consentimiento por escrito para tratar datos sensibles",
+  "descripcion": "Cuando se tratan datos sensibles, además de los requisitos del consentimiento válido, obtenerlo por escrito: firma manuscrita, digital, electrónica u otra modalidad que garantice la voluntad del titular.",
+  "tipo": "obtener_autorizacion",
+  "fuente_ref": [
+   "F1",
+   "F2"
+  ]
+ },
+ "sujeto_obligado": {
+  "descripcion": "Quien trata datos sensibles.",
+  "logica": "todas",
+  "condiciones": [
+   {
+    "variable": "trata_datos_sensibles",
+    "operador": "igual",
+    "valor": true,
+    "fuente_ref": [
+     "F1",
+     "F2"
+    ]
+   }
+  ]
+ },
+ "temporalidad": {
+  "fecha_vigencia": "2025-03-31",
+  "periodicidad": "continua"
+ },
+ "fuentes": [
+  {
+   "id": "F1",
+   "capa": "1_norma",
+   "tipo": "decreto_supremo",
+   "emisor": "Ministerio de Justicia y Derechos Humanos",
+   "numero": "016-2024-JUS",
+   "titulo": "Reglamento de la Ley 29733, Ley de Protección de Datos Personales",
+   "fecha_publicacion": "2024-11-30",
+   "url": "https://www.gob.pe/institucion/anpd/normas-legales/6554453-16-2024-jus",
+   "fuerza": "vinculante_general",
+   "estado": "vigente",
+   "relacion": "crea",
+   "solidez": "alta",
+   "localizador": "art. 8; art. 133.3",
+   "verificado_en": "2026-12-15"
+  },
+  {
+   "id": "F2",
+   "capa": "1_norma",
+   "tipo": "ley",
+   "emisor": "Congreso de la República",
+   "numero": "29733",
+   "titulo": "Ley de Protección de Datos Personales",
+   "fecha_publicacion": "2011-07-03",
+   "fuerza": "vinculante_general",
+   "estado": "vigente",
+   "relacion": "crea",
+   "solidez": "media",
+   "localizador": "art. 13.6",
+   "verificado_en": "2026-12-15"
+  },
+  {
+   "id": "F3",
+   "capa": "2_instrumento_autoridad",
+   "tipo": "nota_prensa",
+   "emisor": "Ministerio de Justicia y Derechos Humanos",
+   "titulo": "Nota del 31 de marzo de 2025: entra en vigencia el nuevo Reglamento de la LPDP",
+   "fecha_publicacion": "2025-03-31",
+   "fuerza": "orientadora",
+   "estado": "vigente",
+   "relacion": "interpreta",
+   "solidez": "alta",
+   "verificado_en": "2026-12-15"
+  }
+ ],
+ "consecuencias": {
+  "calificacion": "grave",
+  "fuente_ref": [
+   "F1"
+  ]
+ },
+ "control_calidad": {
+  "fecha_corte": "2026-12-15",
+  "verificado_en": "2026-12-15",
+  "metodo": "agente",
+  "no_verificado": []
+ }
+}

@@ -1,0 +1,118 @@
+{
+ "id": "PE-DATOS-035",
+ "version_ficha": "1.0.0",
+ "estado_ficha": "verificada",
+ "jurisdiccion": {
+  "pais": "PE",
+  "nivel": "nacional"
+ },
+ "dominio": {
+  "codigo": "proteccion_datos",
+  "sectores": [],
+  "etiquetas": [
+   "derechos_del_titular",
+   "tutela",
+   "reclamacion"
+  ]
+ },
+ "obligacion": {
+  "titulo": "Titular: reclamar ante la autoridad si la empresa niega, responde mal o no responde su solicitud de derechos",
+  "descripcion": "El ejercicio de los derechos empieza con la solicitud que el titular dirige directamente al titular del banco de datos o responsable del tratamiento, que debe responder en los plazos del Reglamento; vencido el plazo sin respuesta, el titular puede considerar denegada su solicitud. La denegatoria o la respuesta insatisfactoria lo habilitan a iniciar el procedimiento trilateral de tutela ante la Dirección de Protección de Datos Personales; la Ley le permite también acudir al Poder Judicial por hábeas data. La reclamación debe contener los requisitos de la Ley 27444 y adjuntar el cargo de la solicitud enviada antes al responsable, el documento con la denegatoria o la respuesta insatisfactoria, si la recibió, y los documentos que acrediten la afectación del derecho, cuando corresponda. Admitida la reclamación, el reclamado tiene 15 días para contestar; el procedimiento se resuelve en un máximo de 30 días desde la contestación o el vencimiento de su plazo, ampliable hasta 30 días más por la complejidad del caso, y contra la resolución solo procede apelación.",
+  "tipo": "otro",
+  "fuente_ref": [
+   "F1",
+   "F2"
+  ]
+ },
+ "sujeto_obligado": {
+  "descripcion": "El titular de los datos personales (la persona natural a quien corresponden) cuya solicitud de derechos fue denegada, respondida de forma insatisfactoria o no respondida en plazo por el titular del banco de datos o responsable del tratamiento.",
+  "logica": "todas",
+  "condiciones": [
+   {
+    "variable": "es_titular_de_los_datos",
+    "operador": "igual",
+    "valor": true,
+    "fuente_ref": [
+     "F1",
+     "F2"
+    ]
+   },
+   {
+    "variable": "solicitud_denegada_o_sin_respuesta",
+    "operador": "igual",
+    "valor": true,
+    "fuente_ref": [
+     "F1",
+     "F2"
+    ]
+   }
+  ]
+ },
+ "temporalidad": {
+  "fecha_vigencia": "2025-03-31",
+  "periodicidad": "por_evento"
+ },
+ "fuentes": [
+  {
+   "id": "F1",
+   "capa": "1_norma",
+   "tipo": "decreto_supremo",
+   "emisor": "Ministerio de Justicia y Derechos Humanos",
+   "numero": "016-2024-JUS",
+   "titulo": "Reglamento de la Ley 29733, Ley de Protección de Datos Personales",
+   "fecha_publicacion": "2024-11-30",
+   "url": "https://www.gob.pe/institucion/anpd/normas-legales/6554453-16-2024-jus",
+   "fuerza": "vinculante_general",
+   "estado": "vigente",
+   "relacion": "crea",
+   "solidez": "alta",
+   "localizador": "arts. 88 a 92 (88.1 a 88.3; 89; 90; 91.1; 92.1); arts. 132 a 134",
+   "verificado_en": "2026-12-15"
+  },
+  {
+   "id": "F2",
+   "capa": "1_norma",
+   "tipo": "ley",
+   "emisor": "Congreso de la República",
+   "numero": "29733",
+   "titulo": "Ley de Protección de Datos Personales",
+   "fecha_publicacion": "2011-07-03",
+   "fuerza": "vinculante_general",
+   "estado": "vigente",
+   "relacion": "crea",
+   "solidez": "media",
+   "localizador": "art. 2 («Titular de datos personales»); art. 24",
+   "verificado_en": "2026-12-15"
+  },
+  {
+   "id": "F3",
+   "capa": "2_instrumento_autoridad",
+   "tipo": "nota_prensa",
+   "emisor": "Ministerio de Justicia y Derechos Humanos",
+   "titulo": "Nota del 31 de marzo de 2025: entra en vigencia el nuevo Reglamento de la LPDP",
+   "fecha_publicacion": "2025-03-31",
+   "fuerza": "orientadora",
+   "estado": "vigente",
+   "relacion": "interpreta",
+   "solidez": "alta",
+   "verificado_en": "2026-12-15"
+  }
+ ],
+ "consecuencias": {
+  "calificacion": "no_tipificada",
+  "fuente_ref": [
+   "F1"
+  ]
+ },
+ "control_calidad": {
+  "fecha_corte": "2026-12-15",
+  "verificado_en": "2026-12-15",
+  "metodo": "agente",
+  "no_verificado": [
+   "Qué pasa si la reclamación no trae el cargo de la solicitud previa: el Reglamento fija los requisitos (art. 89) y remite a la Ley 27444, que no está en la base.",
+   "Si hay un plazo para que el titular presente la reclamación: los artículos citados no lo fijan.",
+   "Cómo se presenta la reclamación (mesa de partes, formulario, costo): no está en las normas citadas."
+  ],
+  "notas": "Es lo que el titular hace para reclamar, no un deber del responsable; las infracciones de los arts. 132 a 134 son del responsable: no atender, impedir u obstaculizar el ejercicio de los derechos es grave (133.1) y atenderlo fuera de plazo es leve (132.7)."
+ }
+}
